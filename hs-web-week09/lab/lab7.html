@@ -7,17 +7,47 @@
   <style>
     /*
     실습 7 · 기본
-
-    문제: :root에 주요 색·글자색·배경색·모서리 반경을 변수로 정의하고, h1·button·.card에서 그 변수를 꺼내 쓰세요.
-    힌트: 정의는 --이름: 값; 꺼내 쓰기는 var(--이름) 입니다.
     꼭 들어가야 하는 것: :root  --main  var(--main)  var(--radius)
     */
-    /* 여기에 CSS를 작성하세요 */
+    :root {
+      --main: #5b2c82;
+      --text: #222222;
+      --bg: #f6f3fa;
+      --radius: 12px;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+    }
+
+    h1 {
+      color: var(--main);
+    }
+
+    button {
+      background-color: var(--main);
+      color: #ffffff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: var(--radius);
+      cursor: pointer;
+    }
+
+    .card {
+      background-color: #ffffff;
+      color: var(--text);
+      border: 2px solid var(--main);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 16px;
+    }
   </style>
 </head>
 <body>
   <h1>제목 h1</h1>
   <p class="intro">문단 p — 위에 작성한 CSS가 이 견본 문서에 적용됩니다.</p>
+  <div class="card">CSS 변수(:root)가 적용된 .card 영역입니다.</div>
   <ul>
     <li>목록 1</li>
     <li>목록 2</li>
