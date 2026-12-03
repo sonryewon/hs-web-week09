@@ -7,17 +7,35 @@
   <style>
     /*
     실습 4 · 기본
-
-    문제: 미디어쿼리 없이 반응형이 되는 갤러리 격자를 만드세요. 칸의 최소 폭은 200px이고, 화면이 넓어지면 열이 자동으로 늘어나야 합니다.
-    힌트: repeat(auto-fit, minmax(200px, 1fr)) 한 줄입니다.
     꼭 들어가야 하는 것: auto-fit  minmax(200px, 1fr)|minmax(200px,1fr)  gap
     */
-    /* 여기에 CSS를 작성하세요 */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .gallery-item {
+      padding: 24px;
+      background-color: #e4f4fc;
+      border: 1px solid #4faee3;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: bold;
+      color: #165273;
+    }
   </style>
 </head>
 <body>
   <h1>제목 h1</h1>
   <p class="intro">문단 p — 위에 작성한 CSS가 이 견본 문서에 적용됩니다.</p>
+  <div class="gallery">
+    <div class="gallery-item">갤러리 1</div>
+    <div class="gallery-item">갤러리 2</div>
+    <div class="gallery-item">갤러리 3</div>
+    <div class="gallery-item">갤러리 4</div>
+  </div>
   <ul>
     <li>목록 1</li>
     <li>목록 2</li>
